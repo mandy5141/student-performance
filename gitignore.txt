@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+student_env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+
+# Saved models
+*.joblib
+
+# Private data
+private_data/
